@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Note: Links/Buttons pe wapas pointer dikhana hai toh: */
+a,
+button {
+  cursor: pointer; /* Optional: Agar hover pe wapas arrow chahiye */
+}
+
+@keyframes slide-right {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-right {
+  animation: slide-right 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
